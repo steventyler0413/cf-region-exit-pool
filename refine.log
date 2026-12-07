@@ -1,6 +1,6 @@
-refining 1467 (ip,port)
-L1/L2 alive: 1451 (12s)
-L3 egress-valid: 1451
+refining 1450 (ip,port)
+L1/L2 alive: 1434 (12s)
+L3 egress-valid: 1434
 Traceback (most recent call last):
   File "/home/runner/work/cf-region-exit-pool/cf-region-exit-pool/src/refine.py", line 387, in <module>
     run(*args, l4=do_l4)
